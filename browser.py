@@ -1,5 +1,5 @@
 class WebPageNode:
-    """Represents a single web page (Doubly Linked List Node)"""
+    """Represents a single web page (Doubly Linked List Node.)"""
     def __init__(self, url, title):
         self.url = url
         self.title = title
